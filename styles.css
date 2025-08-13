@@ -1,0 +1,99 @@
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.363);
+  z-index: -1;
+}
+body {
+  background-image: url('images/background.png');
+  background-size:30%;      /* Ajusta a imagem para cobrir toda a tela */
+  background-repeat: repeat; /* Evita repetição da imagem */
+  background-position: center;  /* Centraliza a imagem */
+  margin: 0;
+  font-family: garamond, serif; /* Fonte padrão */
+}
+
+header {
+  position: relative;  
+  background-image: url('images/background.png');
+  background-size: 10%;
+  background-position: bottom;
+  margin: 0;
+  padding: 0;
+  box-shadow: 2px 5px 100px rgba(0, 0, 0, 0.5);
+  background: rgba(40, 22, 56, 0.7);
+}
+
+.topNav {
+  
+  background-color: rgb(60, 28, 77);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: large;
+}
+
+.topNav a {
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  color: rgb(146, 97, 185);
+  text-decoration: none;
+  font-size: 40px;
+  padding: 30px 26px;
+  float: left;
+  text-align: center;
+  
+}
+
+.topNav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+li {
+  display: inline;
+}
+
+.foxjump {
+  position: absolute;
+  width: 130px; /* Ajuste conforme necessário */
+  height: auto; /* Mantém a proporção da imagem */
+  display: block; /* Garante que a imagem seja tratada como bloco */
+}
+
+.logoTitle {
+  margin-top: 20px; /* Espaçamento superior */
+  width: 600px;   /* Largura desejada */
+  height: auto;   /* Mantém a proporção */
+  display: block; /* Garante que a imagem seja tratada como bloco */
+  margin-left: auto;
+  margin-right: auto;
+
+}
+
+.homeinfo {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 30px;
+  color: rgb(146, 97, 185);
+  text-align: center;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+
+
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #33333300;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
